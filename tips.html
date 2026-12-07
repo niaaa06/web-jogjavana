@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tips & Panduan - JogjaVana</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">Jogja<span>Vana</span></div>
+
+    <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+    </div>
+
+    <nav id="nav-menu">
+        <a href="index.html">Home</a>
+        <a href="sejarah.html">Histori</a>
+        <a href="eksplor.html">Eksplor</a>
+        <a href="itinerary.html">Itinerary</a>
+        <a href="tips.html" class="active">Tips</a>
+         <a href="peta.html">Peta</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <div class="section-title">
+        <h1>Tips & Panduan Liburan di Jogja</h1>
+        <p>Biar liburanmu lancar, hemat, dan nggak salah langkah, baca dulu panduan singkat berikut sebelum berangkat.</p>
+    </div>
+
+    <div class="info-card-grid">
+        <div class="info-card">
+            <div class="card-icon">☀️</div>
+            <h3>Waktu Terbaik</h3>
+            <p>Musim kemarau (sekitar April - Oktober) cocok untuk wisata alam, pantai, dan Lava Tour Merapi.</p>
+        </div>
+        <div class="info-card">
+            <div class="card-icon">🛵</div>
+            <h3>Mobilitas</h3>
+            <p>Sewa motor atau ojek online paling fleksibel. Untuk area kota, TransJogja dan jalan kaki sudah cukup.</p>
+        </div>
+        <div class="info-card">
+            <div class="card-icon">🙏</div>
+            <h3>Sopan Santun</h3>
+            <p>Berpakaian rapi di Keraton dan candi, serta hormati adat setempat selama berkunjung.</p>
+        </div>
+        <div class="info-card">
+            <div class="card-icon">💵</div>
+            <h3>Uang Tunai</h3>
+            <p>Banyak warung, parkir, dan pedagang kaki lima belum menerima QRIS, jadi siapkan uang pecahan kecil.</p>
+        </div>
+    </div>
+
+    <!-- TIPS PER KATEGORI -->
+    <div class="section-title">
+        <h2>Panduan Berdasarkan Kategori</h2>
+    </div>
+
+    <div class="sub-nav tips-filter">
+        <button class="sub-btn active" onclick="filterTips('semua', this)">Semua</button>
+        <button class="sub-btn" onclick="filterTips('transportasi', this)">Transportasi</button>
+        <button class="sub-btn" onclick="filterTips('waktu', this)">Waktu Kunjungan</button>
+        <button class="sub-btn" onclick="filterTips('etika', this)">Etika & Budaya</button>
+        <button class="sub-btn" onclick="filterTips('keamanan', this)">Keamanan</button>
+        <button class="sub-btn" onclick="filterTips('uang', this)">Uang & Belanja</button>
+    </div>
+
+    <div id="wadahTips">
+
+        <div class="hari-box tip-box" data-kategori="transportasi">
+            <h4>Transportasi</h4>
+            <ul>
+                <li>Bandara utama sekarang <strong>Yogyakarta International Airport (YIA)</strong> di Kulon Progo, sekitar 45 km dari pusat kota. Dari sana tersedia kereta bandara, bus Damri, dan taksi.</li>
+                <li>Stasiun Tugu berada di pusat kota, hanya beberapa menit dari Malioboro.</li>
+                <li>Untuk ke Prambanan, kamu bisa naik kereta komuter atau TransJogja, jadi tidak perlu sewa kendaraan.</li>
+                <li>Destinasi di Gunungkidul (pantai, goa) lokasinya jauh dari kota, jadi lebih nyaman dengan motor, mobil sewaan, atau paket tur.</li>
+            </ul>
+        </div>
+
+        <div class="hari-box tip-box" data-kategori="waktu">
+            <h4>Waktu Kunjungan</h4>
+            <ul>
+                <li>Datang pagi hari ke Candi Prambanan, Keraton, dan Taman Sari supaya lebih sepi dan tidak terlalu panas.</li>
+                <li>Sore hari cocok untuk sunset di Pantai Parangtritis, Obelix Hills, atau HeHa Sky View.</li>
+                <li>Malam hari nikmati Malioboro, Alun-Alun Selatan, dan angkringan.</li>
+                <li>Hindari akhir pekan panjang, libur sekolah, serta Natal dan Tahun Baru kalau tidak suka keramaian. Harga hotel biasanya naik dan jalanan padat.</li>
+            </ul>
+        </div>
+
+        <div class="hari-box tip-box" data-kategori="etika">
+            <h4>Etika & Budaya</h4>
+            <ul>
+                <li>Gunakan pakaian sopan saat masuk Keraton dan area candi, hindari pakaian terlalu terbuka.</li>
+                <li>Gunakan tangan kanan saat memberi atau menerima sesuatu, ini dianggap lebih sopan dalam budaya Jawa.</li>
+                <li>Bertanya dulu sebelum memotret abdi dalem atau warga setempat.</li>
+                <li>Jangan memanjat atau duduk di atas struktur candi dan bangunan cagar budaya.</li>
+                <li>Sapaan sederhana seperti "Matur nuwun" (terima kasih) atau "Nyuwun sewu" (permisi) akan sangat dihargai.</li>
+            </ul>
+        </div>
+
+        <div class="hari-box tip-box" data-kategori="keamanan">
+            <h4>Keamanan</h4>
+            <ul>
+                <li>Ombak pantai selatan terkenal kuat. Patuhi rambu dan larangan berenang, terutama di Parangtritis.</li>
+                <li>Ikuti arahan pemandu saat Goa Jomblang, Lava Tour, atau aktivitas ekstrem lain, dan pakai perlengkapan keselamatan yang disediakan.</li>
+                <li>Simpan dompet dan ponsel di tas bagian depan saat berjalan di keramaian seperti Malioboro.</li>
+                <li>Pakai helm dan bawa SIM saat berkendara. Jalur menuju pantai dan bukit banyak yang menanjak dan berkelok.</li>
+                <li>Cek kondisi cuaca dan status Gunung Merapi sebelum merencanakan wisata alam.</li>
+            </ul>
+        </div>
+
+        <div class="hari-box tip-box" data-kategori="uang">
+            <h4>Uang & Belanja</h4>
+            <ul>
+                <li>Tanyakan harga terlebih dahulu sebelum naik becak, andong, atau membeli makanan di tempat yang tidak mencantumkan daftar harga.</li>
+                <li>Pasar Beringharjo cocok untuk batik dan oleh-oleh, dan biasanya harga bisa ditawar dengan sopan.</li>
+                <li>Bawa uang tunai pecahan kecil untuk parkir, toilet, dan tiket masuk di destinasi yang masih manual.</li>
+                <li>Bandingkan harga bakpia dan oleh-oleh di beberapa toko sebelum membeli dalam jumlah banyak.</li>
+            </ul>
+        </div>
+
+    </div>
+
+    <!-- TABEL TRANSPORTASI -->
+    <div class="section-title" style="margin-top: 45px;">
+        <h2>Perbandingan Transportasi di Jogja</h2>
+        <p>Pilih sesuai budget dan tujuan perjalananmu.</p>
+    </div>
+
+    <div class="tabel-wrapper">
+        <table class="tabel-tips">
+            <thead>
+                <tr>
+                    <th>Transportasi</th>
+                    <th>Perkiraan Biaya</th>
+                    <th>Cocok Untuk</th>
+                    <th>Catatan</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>TransJogja</strong></td>
+                    <td>± Rp 4.000 / naik</td>
+                    <td>Backpacker, area kota</td>
+                    <td>Murah, tapi rute dan jam terbatas.</td>
+                </tr>
+                <tr>
+                    <td><strong>Ojek Online</strong></td>
+                    <td>± Rp 10.000 - 30.000 / trip dekat</td>
+                    <td>Perjalanan singkat dalam kota</td>
+                    <td>Praktis, tarif tergantung jarak dan jam sibuk.</td>
+                </tr>
+                <tr>
+                    <td><strong>Sewa Motor</strong></td>
+                    <td>± Rp 70.000 - 120.000 / hari</td>
+                    <td>Solo traveler, pasangan</td>
+                    <td>Siapkan SIM C, KTP, dan periksa kondisi motor.</td>
+                </tr>
+                <tr>
+                    <td><strong>Sewa Mobil + Sopir</strong></td>
+                    <td>± Rp 600.000 - 1.000.000 / hari</td>
+                    <td>Keluarga, rombongan</td>
+                    <td>Biasanya belum termasuk BBM dan parkir.</td>
+                </tr>
+                <tr>
+                    <td><strong>Becak / Andong</strong></td>
+                    <td>Nego, ± Rp 30.000 - 100.000</td>
+                    <td>Keliling kawasan Malioboro dan Keraton</td>
+                    <td>Sepakati harga dan rute sebelum naik.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    <p class="catatan-kecil">*Harga bersifat perkiraan dan dapat berubah sewaktu-waktu. Cek tarif terbaru sebelum berangkat.</p>
+
+    <!-- CHECKLIST -->
+    <div class="section-title" style="margin-top: 45px;">
+        <h2>Checklist Persiapan Sebelum Berangkat</h2>
+        <p>Centang barang yang sudah kamu siapkan.</p>
+    </div>
+
+    <div class="checklist-box">
+        <label><input type="checkbox" onchange="hitungChecklist()"> Tiket transportasi (kereta, pesawat, atau bus)</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Booking penginapan</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Uang tunai pecahan kecil</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Pakaian sopan untuk Keraton dan candi</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Topi, kacamata hitam, dan tabir surya</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Jas hujan atau payung kecil</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Power bank dan charger</label>
+        <label><input type="checkbox" onchange="hitungChecklist()"> Obat pribadi dan botol minum</label>
+
+        <div class="progress-bar"><div id="progressIsi" class="progress-isi"></div></div>
+        <p id="progressTeks" class="progress-teks">0 dari 8 persiapan selesai</p>
+    </div>
+
+    <!-- FAQ -->
+    <div class="section-title" style="margin-top: 45px;">
+        <h2>Pertanyaan yang Sering Diajukan (FAQ)</h2>
+    </div>
+
+    <div class="faq-list">
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Berapa hari ideal untuk liburan di Jogja? <span class="faq-ikon">▾</span></button>
+            <div class="faq-a"><p>Untuk menikmati destinasi utama, 3 sampai 4 hari sudah cukup nyaman. Kalau hanya punya 1 sampai 2 hari, fokuskan ke satu tema seperti budaya atau kuliner. Kamu bisa coba fitur Itinerary kami untuk membantu menyusunnya.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Apakah Jogja aman untuk wisatawan solo? <span class="faq-ikon">▾</span></button>
+            <div class="faq-a"><p>Secara umum Jogja ramah untuk wisatawan solo. Tetap waspada terhadap barang bawaan di tempat ramai, hindari area sepi saat larut malam, dan pastikan transportasi pulang sudah jelas.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Apakah tiket masuk bisa dibayar nontunai? <span class="faq-ikon">▾</span></button>
+            <div class="faq-a"><p>Beberapa destinasi besar sudah menerima pembayaran digital, tetapi banyak tempat lain, parkir, dan warung masih tunai. Sebaiknya selalu bawa uang tunai sebagai cadangan.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Apa oleh-oleh khas Jogja yang wajib dibeli? <span class="faq-ikon">▾</span></button>
+            <div class="faq-a"><p>Yang paling populer adalah bakpia, yangko, geplak, dan batik. Kamu juga bisa membeli kerajinan perak di Kotagede atau gerabah di Kasongan.</p></div>
+        </div>
+
+        <div class="faq-item">
+            <button class="faq-q" onclick="toggleFaq(this)">Apakah perlu pemandu untuk wisata alam dan goa? <span class="faq-ikon">▾</span></button>
+            <div class="faq-a"><p>Untuk aktivitas seperti Goa Jomblang, Lava Tour, dan susur goa, pemandu resmi sangat disarankan demi keselamatan. Biasanya sudah termasuk dalam paket tiket.</p></div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="cta-banner" style="margin-top: 45px;">
+        <h2>Siap Menyusun Rencana Perjalananmu?</h2>
+        <p>Setelah membaca tips di atas, saatnya merancang itinerary yang sesuai dengan gaya liburanmu.</p>
+        <a href="itinerary.html" class="btn-secondary">Rancang Itinerary Sekarang</a>
+    </section>
+
+</main>
+
+<footer>
+    <div class="footer-content">
+        <p>&copy; 2026 JogjaVana</p>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

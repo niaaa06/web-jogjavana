@@ -10,7 +10,6 @@
 <header>
     <div class="logo">Jogja<span>Vana</span></div>
 
-    <!-- Tombol Hamburger (Wajib ada di setiap file HTML) -->
     <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
         <span></span>
         <span></span>
@@ -21,7 +20,9 @@
         <a href="index.html">Home</a>
         <a href="sejarah.html">Histori</a>
         <a href="eksplor.html">Eksplor</a>
-        <a href="itinerary.html">Itinerary</a>
+        <a href="itinerary.html" class="active">Itinerary</a>
+        <a href="tips.html">Tips</a>
+        <a href="peta.html">Peta</a>
     </nav>
 </header>
 
@@ -31,7 +32,6 @@
             <p>Bingung mau ke mana saja selama di Jogja? Isikan preferensi liburanmu di bawah ini dan biarkan sistem merancang rincian perjalanan secara otomatis!</p>
         </div>
 
-       <!-- FORM CUSTOM ITINERARY -->
 <form id="formItinerary" class="form-itinerary" onsubmit="buatItinerary(event)">
     <div class="form-group">
         <label for="durasi">1. Berapa lama kamu berencana liburan di Jogja?</label>
@@ -43,13 +43,11 @@
         </select>
     </div>
 
-    <!-- TAMBAHAN: JUMLAH ORANG -->
     <div class="form-group">
         <label for="jumlahOrang">2. Berapa jumlah orang yang akan ikut?</label>
         <input type="number" id="jumlahOrang" min="1" value="1" placeholder="Masukkan jumlah peserta" required>
     </div>
 
-    <!-- PILIHAN KATEGORI FOKUS UTAMA -->
     <div class="form-group">
         <label for="fokus">3. Apa fokus utama liburanmu?</label>
         <select id="fokus" required>
@@ -70,7 +68,6 @@
 
     <button type="submit" class="btn-primary" style="width: 100%; border: none; cursor: pointer; padding: 14px; font-size: 16px;">Rancang Rencana Liburanku</button>
 </form>
-        <!-- WADAH HASIL ITINERARY -->
         <div id="hasilItinerary" class="hasil-itinerary" style="display: none;">
             <h3>Rekomendasi Rencana Perjalananmu:</h3>
             <div id="detailRencana"></div>
@@ -79,7 +76,7 @@
 
     <footer>
         <div class="footer-content">
-            <p>&copy; 2026 Proyek Akhir Web - Pesona Yogyakarta</p>
+            <p>&copy; 2026 JogjaVana</p>
         </div>
     </footer>
 

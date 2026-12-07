@@ -9,8 +9,7 @@
 <body>
     <header>
     <div class="logo">Jogja<span>Vana</span></div>
-
-    <!-- Tombol Hamburger (Wajib ada di setiap file HTML) -->
+ 
     <div class="menu-toggle" id="mobile-menu" onclick="toggleMenu()">
         <span></span>
         <span></span>
@@ -18,10 +17,12 @@
     </div>
 
     <nav id="nav-menu">
-        <a href="index.html">Home</a>
+        <a href="index.html" class="active">Home</a>
         <a href="sejarah.html">Histori</a>
         <a href="eksplor.html">Eksplor</a>
         <a href="itinerary.html">Itinerary</a>
+        <a href="tips.html">Tips</a>
+        <a href="peta.html">Peta</a>
     </nav>
 </header>
     <section class="hero">
@@ -29,21 +30,6 @@
             <h1 id="salamOtomatic">Selamat Datang di Jogja</h1>
             <p>Rasakan kehangatan budaya, kelezatan kuliner legendaris, dan keindahan alam yang tak terlupakan.</p>
             <a href="eksplor.html" class="btn-primary">Jelajahi Destinasi</a>
-        </div>
-    </section>
-
-    <section class="stats-bar">
-        <div class="stat-item">
-            <h3>100+</h3>
-            <p>Destinasi Wisata</p>
-        </div>
-        <div class="stat-item">
-            <h3>50+</h3>
-            <p>Kuliner Legendaris</p>
-        </div>
-        <div class="stat-item">
-            <h3>100%</h3>
-            <p>Istimewa & Ramah</p>
         </div>
     </section>
 
@@ -88,7 +74,6 @@
     <section class="slider-section" style="text-align: center; margin: 30px 0;">
         <h2>Galeri Foto Jogja</h2>
 
-        <!-- Wrapper utama slider -->
         <div class="slider-wrapper">
             <!-- Tombol Kiri -->
             <button onclick="geserGambar(-1)" class="btn-primary">❮</button>

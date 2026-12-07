@@ -1,6 +1,3 @@
-/* ==========================================
-   GAYA UTAMA & ASLI (TIDAK DIUBAH)
-   ========================================== */
 * {
     margin: 0;
     padding: 0;
@@ -52,7 +49,6 @@ header nav a:hover, header nav a.active {
     color: #E6B800;
 }
 
-/* Tombol Hamburger (Untuk Semua Halaman di HP) */
 .menu-toggle {
     display: none;
     flex-direction: column;
@@ -253,9 +249,6 @@ p {
     margin-bottom: 20px;
 }
 
-/* ==========================================
-   KARTU EKSPLOR (GAYA LAMA)
-   ========================================== */
 .kumpulan-kartu {
     display: flex;
     flex-wrap: wrap;
@@ -281,9 +274,6 @@ p {
     margin-bottom: 10px;
 }
 
-/* ==========================================
-   FORM & ITINERARY (GAYA LAMA)
-   ========================================== */
 form {
     display: flex;
     flex-direction: column;
@@ -308,7 +298,6 @@ button:hover {
     background-color: #332419;
 }
 
-/* SLIDER FOTO BERANDA (DISAMPING, TIDAK ATAS-BAWAH) */
 .slider-wrapper {
     display: flex;
     align-items: center;
@@ -325,9 +314,6 @@ button:hover {
     margin-bottom: 10px;
 }
 
-/* ==========================================
-   MODAL DETAIL (GAYA LAMA)
-   ========================================== */
 .modal {
     display: none;
     position: fixed;
@@ -416,7 +402,7 @@ button:hover {
 
 /* FOOTER (DI TENGAH) */
 footer {
-    background-color: #333;
+    background-color: #4A3525;
     color: white;
     text-align: center;
     padding: 20px 0;
@@ -430,7 +416,6 @@ footer {
     color: #ccc;
 }
 
-/* Tombol Melompat ke Kategori */
 .sub-nav {
     display: flex;
     justify-content: center;
@@ -592,9 +577,6 @@ footer {
     text-align: center;
 }
 
-/* ==========================================
-   SEJARAH & TIMELINE (GAYA LAMA YANG AMAN)
-   ========================================== */
 .hero-sejarah {
     background: linear-gradient(rgba(74, 53, 37, 0.75), rgba(74, 53, 37, 0.85)), url('../assets/images/candi prambanan.jpg') center/cover no-repeat;
     color: #FFF;
@@ -771,17 +753,12 @@ footer {
     line-height: 1.5;
 }
 
-
-/* ==========================================
-   MEDIA QUERY RESPONSIF HP (UNTUK SEMUA HALAMAN)
-   ========================================== */
 @media (max-width: 768px) {
-    /* Munculkan Hamburger Menu di HP untuk SEMUA halaman */
+
     .menu-toggle {
         display: flex;
     }
 
-    /* Ubah Navigasi jadi Menu Dropdown Buka-Tutup */
     header nav {
         display: none;
         flex-direction: column;
@@ -806,12 +783,10 @@ footer {
         display: block;
     }
 
-    /* Kartu Eksplor menyesuaikan lebar HP */
     .kartu {
         width: 100% !important;
     }
 
-    /* Grid Beranda & Fitur jadi 1 kolom */
     .features-grid {
         flex-direction: column;
     }
@@ -821,7 +796,6 @@ footer {
         gap: 15px;
     }
 
-    /* Timeline Sejarah versi HP */
     .timeline::after {
         left: 20px;
     }
@@ -844,9 +818,6 @@ footer {
         right: auto;
     }
 
-    /* ==========================================
-       TAMBAHAN: AUDIO & GALERI FOTO UNTUK HP
-       ========================================== */
     .audio-widget {
         flex-direction: column;
         text-align: center;
@@ -883,5 +854,405 @@ footer {
         padding: 8px 12px;
         font-size: 14px;
         height: auto !important;
+    }
+}
+
+/* ===== HALAMAN TIPS & PANDUAN ===== */
+.sub-btn.active {
+    background-color: #4A3525;
+    color: #FFF;
+    border-color: #4A3525;
+}
+
+.tip-box ul li {
+    line-height: 1.6;
+}
+
+.tabel-wrapper {
+    overflow-x: auto;
+    border-radius: 10px;
+    border: 1px solid #E0D0C0;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.tabel-tips {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+    background-color: #FFF;
+}
+
+.tabel-tips th {
+    background-color: #4A3525;
+    color: #E6B800;
+    padding: 12px 15px;
+    text-align: left;
+    font-size: 14px;
+}
+
+.tabel-tips td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #F0E8DF;
+    font-size: 14px;
+    color: #444;
+    text-align: left;
+}
+
+.tabel-tips tbody tr:nth-child(even) {
+    background-color: #FDFBF7;
+}
+
+.tabel-tips tbody tr:hover {
+    background-color: #FFF8EE;
+}
+
+.catatan-kecil {
+    font-size: 12px;
+    color: #888;
+    margin-top: 10px;
+    text-align: left;
+}
+
+.checklist-box {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #F8F3ED;
+    border: 1px solid #E0D0C0;
+    border-radius: 12px;
+    padding: 25px 30px;
+}
+
+.checklist-box label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 0;
+    border-bottom: 1px solid #E8DDD0;
+    color: #4A3525;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.checklist-box input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    accent-color: #4A3525;
+    cursor: pointer;
+}
+
+.progress-bar {
+    height: 10px;
+    background-color: #E0D0C0;
+    border-radius: 10px;
+    margin-top: 20px;
+    overflow: hidden;
+}
+
+.progress-isi {
+    height: 100%;
+    width: 0%;
+    background-color: #E6B800;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+.progress-teks {
+    text-align: center;
+    margin: 10px 0 0 0;
+    font-size: 14px;
+    font-weight: 600;
+    color: #4A3525;
+}
+
+.faq-list {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+.faq-item {
+    border: 1px solid #E0D0C0;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    overflow: hidden;
+    background-color: #FFF;
+}
+
+.faq-q {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    text-align: left;
+    background-color: #FFF8EE;
+    color: #4A3525;
+    padding: 15px 20px;
+    border-radius: 0;
+    font-size: 15px;
+}
+
+.faq-q:hover {
+    background-color: #F4EBE1;
+}
+
+.faq-ikon {
+    transition: transform 0.3s ease;
+    color: #E6B800;
+    font-size: 18px;
+}
+
+.faq-a {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.35s ease;
+    padding: 0 20px;
+}
+
+.faq-a p {
+    margin: 15px 0;
+    color: #555;
+    text-align: left;
+}
+
+.faq-item.terbuka .faq-a {
+    max-height: 250px;
+}
+
+.faq-item.terbuka .faq-ikon {
+    transform: rotate(180deg);
+}
+
+@media (max-width: 768px) {
+    .checklist-box {
+        padding: 18px;
+    }
+}
+
+/* ===== HALAMAN PETA INTERAKTIF ===== */
+.peta-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 15px;
+    color: #4A3525;
+    font-weight: 600;
+    font-size: 15px;
+}
+
+.peta-info .btn-primary {
+    padding: 9px 20px;
+    font-size: 14px;
+}
+
+.pesan-lokasi {
+    background-color: #FFF8EE;
+    border-left: 4px solid #E6B800;
+    padding: 10px 15px;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #4A3525;
+    text-align: left;
+}
+
+.peta-layout {
+    display: grid;
+    grid-template-columns: 1fr 290px;
+    gap: 15px;
+}
+
+/* isolation supaya peta tidak menimpa navbar sticky */
+.peta-container {
+    position: relative;
+    z-index: 0;
+    isolation: isolate;
+    border: 2px solid #E0D0C0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#petaJogja {
+    width: 100%;
+    height: 560px;
+}
+
+.peta-error {
+    padding: 30px;
+    text-align: center;
+    color: #A33;
+}
+
+.peta-daftar {
+    height: 560px;
+    overflow-y: auto;
+    background-color: #F8F3ED;
+    border: 1px solid #E0D0C0;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.peta-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: #FFF;
+    border: 1px solid #E8DDD0;
+    border-left: 4px solid #E6B800;
+    border-radius: 6px;
+    padding: 10px 12px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.peta-item:hover {
+    transform: translateX(4px);
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+.peta-item .peta-emoji {
+    font-size: 22px;
+}
+
+.peta-item strong {
+    display: block;
+    font-size: 14px;
+    color: #4A3525;
+    line-height: 1.3;
+}
+
+.peta-item small {
+    color: #888;
+    font-size: 12px;
+}
+
+.peta-kosong {
+    text-align: center;
+    color: #888;
+    padding: 20px 10px;
+    font-size: 14px;
+}
+
+/* Penanda (pin) di peta */
+.pin-wadah {
+    background: transparent;
+    border: none;
+}
+
+.pin {
+    width: 34px;
+    height: 34px;
+    border-radius: 50% 50% 50% 0;
+    transform: rotate(-45deg);
+    border: 2px solid #FFF;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.pin span {
+    transform: rotate(45deg);
+    font-size: 16px;
+    line-height: 1;
+}
+
+/* Popup */
+.popup-peta {
+    width: 210px;
+}
+
+.popup-peta img {
+    width: 100%;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 6px;
+}
+
+.popup-peta h4 {
+    color: #4A3525;
+    margin-bottom: 4px;
+    font-size: 15px;
+    text-align: left;
+}
+
+.popup-peta p {
+    margin: 0 0 6px 0;
+    font-size: 12px;
+    line-height: 1.4;
+    color: #555;
+    text-align: left;
+}
+
+.popup-aksi {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+}
+
+.popup-aksi button,
+.popup-aksi a {
+    flex: 1;
+    text-align: center;
+    padding: 7px 4px;
+    font-size: 12px;
+    font-weight: bold;
+    border-radius: 15px;
+    text-decoration: none;
+    cursor: pointer;
+    border: none;
+}
+
+.popup-aksi button {
+    background-color: #4A3525;
+    color: #FFF;
+}
+
+.popup-aksi a {
+    background-color: #E6B800;
+    color: #333 !important;
+}
+
+/* Legenda */
+.peta-legenda {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 18px;
+    margin-top: 18px;
+    padding: 12px;
+    background-color: #F8F3ED;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #4A3525;
+}
+
+.legenda-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.legenda-titik {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    border: 2px solid #FFF;
+    box-shadow: 0 0 0 1px #CCC;
+}
+
+@media (max-width: 768px) {
+    .peta-layout {
+        grid-template-columns: 1fr;
+    }
+
+    #petaJogja {
+        height: 400px;
+    }
+
+    .peta-daftar {
+        height: 260px;
     }
 }
